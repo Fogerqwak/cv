@@ -1,0 +1,5 @@
+# Untracks the metadata file containing sensitive information
+metadata.yml
+
+# Untracks PDF files
+*.pdf
