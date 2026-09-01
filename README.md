@@ -1,14 +1,13 @@
-# Basic CV Template
+# CV
 
-A basic template for your Curriculum Vitae (CV) or Résumé written in [Typst](https://typst.app).
+My Public Resume/CV Available
 
-Easy to setup, has automation processes that make it easier for you to share your latest CV always.
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/Fogerqwak/CV)
 
-- [ ] TODO: Add the steps for setting up and following it.
+[![latest release tag](https://img.shields.io/github/v/tag/Fogerqwak/CV?label=download%20pdf)](https://github.com/Fogerqwak/CV/releases/latest/download/Bohdan_Sulyma_Resume.pdf)
+![GitHub release date](https://img.shields.io/github/release-date/Fogerqwak/CV)
+![GitHub commits since latest release (by date)](https://img.shields.io/github/commits-since/Fogerqwak/CV/latest)
 
----
+You can download the latest CV as PDF by clicking on the [![latest release tag](https://img.shields.io/github/v/tag/Fogerqwak/CV?label=download%20pdf)](https://github.com/Fogerqwak/CV/releases/latest/download/Bohdan_Sulyma_Resume.pdf) badge.
 
-### Acknowledgements:
-
-1. [stuxf/basic-typst-resume-template](https://github.com/stuxf/basic-typst-resume-template) - Original Typst CV template by Stephen Xu
-2. [aerabi/hacktoberfest-cv](https://github.com/aerabi/hacktoberfest-cv) by [Mohammad-Ali A'RÂBI](https://github.com/aerabi) - GitHub Actions automation workflow and Release
+To access the older versions, navigate to the [Releases](https://github.com/Fogerqwak/CV/releases) section on the right.
